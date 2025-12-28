@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Professeurs</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body onload="afficherProfesseurs()">
+
+
+<header>
+    <h2>Gestion des Professeurs</h2>
+</header>
+
+<div class="container">
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="active"><a href="prof.html">Professeurs</a></li>
+            <li><a href="etud.html">Étudiants</a></li>
+            <li><a href="jury.html">Jurys</a></li>
+            <li><a href="planning.html">Planning</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+      <button onclick="ajouterProf()">➕ Ajouter Professeur</button>
+
+       <table id="tableProfesseurs">
+
+            <tr>
+                <th>Nom</th>
+                <th>Spécialité</th>
+            </tr>
+            <tr>
+                <td>Pr. Ahmed</td>
+                <td>Informatique</td>
+            </tr>
+            <tr>
+                <td>Pr. Salma</td>
+                <td>Réseaux</td>
+            </tr>
+        </table>
+    </main>
+
+</div>
+
+<script src="tt.js"></script>
+</body>
+</html>

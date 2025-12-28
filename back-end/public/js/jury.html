@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Jurys</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<header>
+    <h2>Gestion des Jurys</h2>
+</header>
+
+<div class="container">
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="prof.html">Professeurs</a></li>
+            <li><a href="etud.html">Étudiants</a></li>
+            <li class="active"><a href="jury.html">Jurys</a></li>
+            <li><a href="planning.html">Planning</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <h3>Former un jury</h3>
+
+        <form class="card">
+            <label>Encadrant :</label>
+           <select id="encadrant">
+                <option>Pr. Ahmed</option>
+                <option>Pr. Omar</option>
+                <option>Pr.Hajar</option>
+            </select>
+
+            <label>Rapporteur :</label>
+           <select id="rapporteur">
+                <option>Pr. Salma</option>
+                <option >Pr.Samira</option>
+                <option>Pr.Khalid</option>
+            </select>
+
+            <label>Examinateur :</label>
+         <select id="examinateur">
+                <option>Pr. Omar</option>
+                <option>Pr. Salim</option>
+                <option>Pr.Hamza</option>
+            </select>
+
+            <label>Président du jury :</label>
+           <select id="president">
+                <option>Pr. Ahmed</option>
+                <option>Pr. Hajar</option>
+                <option>Pr. Marwan</option>
+            </select>
+       <button type="button" onclick="validerJury()">Valider Jury</button>
+        </form>
+    </main>
+
+</div>
+
+<script src="tt.js"></script>
+</body>
+</html>
+

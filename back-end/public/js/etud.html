@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Étudiants</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body onload="afficherEtudiants()">
+
+<header>
+    <h2>Gestion des Étudiants</h2>
+</header>
+
+<div class="container">
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="prof.html">Professeurs</a></li>
+            <li class="active"><a href="etud.html">Étudiants</a></li>
+            <li><a href="jury.html">Jurys</a></li>
+            <li><a href="planning.html">Planning</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+   <button onclick="ajouterEtudiant()">➕ Ajouter Étudiant</button>
+        <table id="tableEtudiants"></table>
+    </main>
+
+</div>
+
+<script src="tt.js"></script>
+</body>
+</html>

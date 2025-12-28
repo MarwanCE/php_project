@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Planning des Soutenances</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body onload="afficherSoutenancesPlanning()">
+
+<header>
+    <h2>Planning des Soutenances</h2>
+</header>
+
+<div class="container">
+
+    <nav class="sidebar">
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="prof.html">Professeurs</a></li>
+            <li><a href="etud.html">Étudiants</a></li>
+            <li><a href="jury.html">Jurys</a></li>
+            <li class="active"><a href="planning.html">Planning</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <h3>Planifier une soutenance</h3>
+
+        <form class="card" onsubmit="event.preventDefault(); planifierSoutenance();">
+            <label>Nom de l’étudiant :</label>
+            <input type="text" id="etudiant" required>
+
+            <label>Date :</label>
+            <input type="date" id="date" required>
+
+            <label>Heure :</label>
+            <input type="time" id="heure" required>
+
+            <label>Salle :</label>
+            <input type="text" id="salle" required>
+
+            <label>Président du jury :</label>
+            <input type="text" id="president" required>
+
+            <button type="submit">Planifier</button>
+        </form>
+
+        <h3>Soutenances planifiées</h3>
+        <table id="tablePlanningSoutenances"></table>
+    </main>
+
+</div>
+
+<script src="tt.js"></script>
+</body>
+</html>

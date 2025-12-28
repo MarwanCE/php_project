@@ -1,0 +1,26 @@
+# ===== Global =====
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# ===== Laravel =====
+back-end/vendor/
+back-end/storage/logs/
+back-end/storage/framework/
+back-end/bootstrap/cache/
+
+# Laravel env
+back-end/.env
+
+# ===== React =====
+front-end/node_modules/
+front-end/build/
+front-end/dist/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+*.log
+
